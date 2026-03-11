@@ -1,0 +1,21 @@
+{
+  "name": "BRVM Portfolio Analyzer",
+  "short_name": "BRVM Analyzer",
+  "description": "Analyseur de mouvements boursiers BRVM",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8f9fa",
+  "theme_color": "#198754",
+  "icons": [
+    {
+      "src": "logoapp.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logoapp.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
